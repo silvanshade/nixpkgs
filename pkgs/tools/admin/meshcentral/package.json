@@ -114,7 +114,7 @@
     "jsdom": "22.1.0",
     "esprima": "4.0.1",
     "minify-js": "0.0.4",
-    "html-minifier": "4.0.0",
+    "html-minifier": "5.0.1",
     "@crowdsec/express-bouncer": "0.1.0",
     "archiver-zip-encrypted": "1.0.11",
     "googleapis": "128.0.0",
