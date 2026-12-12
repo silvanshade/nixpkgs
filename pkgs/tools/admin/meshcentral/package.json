@@ -98,7 +98,7 @@
     "aedes": "0.39.0",
     "mysql2": "3.6.2",
     "@mysql/xdevapi": "8.0.33",
-    "mongodb": "4.13.0",
+    "mongodb": "7.9.0",
     "saslprep": "1.0.3",
     "pg": "8.7.1",
     "pgtools": "0.3.2",
